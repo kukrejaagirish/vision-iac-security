@@ -1,5 +1,7 @@
 # V.I.S.I.O.N. — Cloud & IaC Security Auditor + MCP Server
 
+[![V.I.S.I.O.N. IaC Security MCP server](https://glama.ai/mcp/servers/kukrejaagirish/vision-iac-security/badges/card.svg)](https://glama.ai/mcp/servers/kukrejaagirish/vision-iac-security)
+
 **V.I.S.I.O.N.** (*Vulnerability & Infrastructure Security Inspection, Observability & Normalization*) is a lightweight, zero-dependency Python CLI and **JSON-RPC 2.0 `stdio` MCP Server** that audits **Terraform (`.tf`/`.tfvars`)**, **Kubernetes YAML manifests**, and **Dockerfiles** against **CIS Benchmarks** and **OWASP IaC / Kubernetes Top 10** before cloud infrastructure reaches production.
 
 ---
