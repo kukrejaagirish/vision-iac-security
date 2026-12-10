@@ -1,0 +1,16 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payment-worker
+spec:
+  template:
+    spec:
+      hostNetwork: false
+      containers:
+        - name: worker
+          image: ghcr.io/fintech/worker:1.4.2
+          securityContext:
+            privileged: false
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            runAsUser: 10001

@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payment-worker
+spec:
+  template:
+    spec:
+      hostNetwork: true
+      hostPID: true
+      containers:
+        - name: worker
+          image: ghcr.io/fintech/worker:1.4.2
+          securityContext:
+            privileged: true
+            allowPrivilegeEscalation: true
+            runAsNonRoot: false
+          volumeMounts:
+            - mountPath: /var/run/docker.sock
+              name: dockersock
+      volumes:
+        - name: dockersock
+          hostPath:
+            path: /var/run/docker.sock

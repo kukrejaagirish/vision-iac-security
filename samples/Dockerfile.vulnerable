@@ -1,0 +1,5 @@
+FROM python:latest
+ENV AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+ADD https://example.com/agent.tar.gz /tmp/agent.tar.gz
+USER root
+CMD ["python3", "app.py"]
