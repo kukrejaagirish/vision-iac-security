@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="488" viewBox="0 0 980 488">
+  <rect width="980" height="488" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="980" height="44" rx="12" fill="#161b22"/>
+  <rect y="32" width="980" height="12" fill="#161b22"/>
+  <circle cx="22" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="22" r="6" fill="#27c93f"/>
+  <text x="490" y="27" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">V.I.S.I.O.N. v1.0.0 — 04-tests-and-mcp-server</text>
+  <text x="24" y="68" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">gk@sec-lab:~/vision-iac-security$ python3 -m unittest discover -s tests -v</text>
+  <text x="24" y="88" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">test_hardened_k8s (test_vision.TestVisionEngine.test_hardened_k8s) ... ok</text>
+  <text x="24" y="108" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">test_hardened_terraform (test_vision.TestVisionEngine.test_hardened_terraform) ... ok</text>
+  <text x="24" y="128" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">test_mcp_server_protocol (test_vision.TestVisionEngine.test_mcp_server_protocol) ... ok</text>
+  <text x="24" y="148" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">test_vulnerable_dockerfile (test_vision.TestVisionEngine.test_vulnerable_dockerfile) ... ok</text>
+  <text x="24" y="168" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">test_vulnerable_k8s (test_vision.TestVisionEngine.test_vulnerable_k8s) ... ok</text>
+  <text x="24" y="188" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">test_vulnerable_terraform (test_vision.TestVisionEngine.test_vulnerable_terraform) ... ok</text>
+  <text x="24" y="208" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="228" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">----------------------------------------------------------------------</text>
+  <text x="24" y="248" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">Ran 6 tests in 0.002s</text>
+  <text x="24" y="268" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="288" fill="#56d364" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">OK</text>
+  <text x="24" y="308" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="328" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">gk@sec-lab:~/vision-iac-security$ echo &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/list&quot;}&#x27; | python</text>
+  <text x="24" y="348" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  3 vision.py mcp</text>
+  <text x="24" y="368" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">{&quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;id&quot;: 1, &quot;result&quot;: {&quot;tools&quot;: [{&quot;name&quot;: &quot;vision_audit_terraform&quot;, &quot;description</text>
+  <text x="24" y="388" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  &quot;: &quot;Audit Terraform (.tf/.tfvars) configuration for CIS AWS &amp; OWASP IaC misconfigurations (pub</text>
+  <text x="24" y="408" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  lic S3, 0.0.0.0/0, wildcard IAM, unencrypted storage, hardcoded secrets).&quot;, &quot;inputSchema&quot;: {&quot;t</text>
+  <text x="24" y="428" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  ype&quot;: &quot;object&quot;, &quot;properties&quot;: {&quot;content&quot;: {&quot;type&quot;: &quot;string&quot;, &quot;description&quot;: &quot;Raw Terraform HCL</text>
+  <text x="24" y="448" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">   content&quot;}, &quot;filename&quot;: {&quot;type&quot;: &quot;string&quot;,...</text>
+</svg>

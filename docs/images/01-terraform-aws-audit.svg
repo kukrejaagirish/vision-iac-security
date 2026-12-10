@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="888" viewBox="0 0 980 888">
+  <rect width="980" height="888" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="980" height="44" rx="12" fill="#161b22"/>
+  <rect y="32" width="980" height="12" fill="#161b22"/>
+  <circle cx="22" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="22" r="6" fill="#27c93f"/>
+  <text x="490" y="27" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">V.I.S.I.O.N. v1.0.0 — 01-terraform-aws-audit</text>
+  <text x="24" y="68" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">gk@sec-lab:~/vision-iac-security$ python3 vision.py terraform samples/vulnerable_aws.tf</text>
+  <text x="24" y="88" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">=================================================================</text>
+  <text x="24" y="108" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  V.I.S.I.O.N. v1.0.0 - Cloud &amp; IaC Security Auditor</text>
+  <text x="24" y="128" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">=================================================================</text>
+  <text x="24" y="148" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">Target       : samples/vulnerable_aws.tf</text>
+  <text x="24" y="168" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">Scanner      : TERRAFORM</text>
+  <text x="24" y="188" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">Risk Score   : 0/100 (Grade F) [FAIL]</text>
+  <text x="24" y="208" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">Findings     : 5 (CRITICAL: 3, HIGH: 2, MEDIUM: 0, LOW: 0)</text>
+  <text x="24" y="228" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">-----------------------------------------------------------------</text>
+  <text x="24" y="248" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">[CRITICAL] VISION-001 - Public S3 Bucket ACL Enabled</text>
+  <text x="24" y="268" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Resource    : aws_s3_bucket.kyc_archive (line 7)</text>
+  <text x="24" y="288" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Evidence    : acl    = &quot;public-read&quot;</text>
+  <text x="24" y="308" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Standard    : CIS AWS 2.1.5 / CWE-284</text>
+  <text x="24" y="328" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Remediation : Set acl = &quot;private&quot; and enable aws_s3_bucket_public_access_block.</text>
+  <text x="24" y="348" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="368" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">[CRITICAL] VISION-002 - Unrestricted Ingress from 0.0.0.0/0</text>
+  <text x="24" y="388" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Resource    : aws_security_group.prod_ssh (line 16)</text>
+  <text x="24" y="408" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Evidence    : cidr_blocks = [&quot;0.0.0.0/0&quot;]</text>
+  <text x="24" y="428" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Standard    : CIS AWS 5.2 / CWE-284</text>
+  <text x="24" y="448" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Remediation : Restrict ingress cidr_blocks to corporate VPN/bastion CIDRs instead of 0.0.0.0/0</text>
+  <text x="24" y="468" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  .</text>
+  <text x="24" y="488" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="508" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">[HIGH] VISION-004 - Encryption at Rest Disabled</text>
+  <text x="24" y="528" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Resource    : aws_db_instance.ledger_rds (line 23)</text>
+  <text x="24" y="548" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Evidence    : storage_encrypted = false</text>
+  <text x="24" y="568" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Standard    : CIS AWS 2.2.1 / CWE-311</text>
+  <text x="24" y="588" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Remediation : Set encrypted = true / storage_encrypted = true with a customer-managed KMS key.</text>
+  <text x="24" y="608" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="628" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">[CRITICAL] VISION-005 - Hardcoded Cloud Secret or Password in IaC</text>
+  <text x="24" y="648" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Resource    : aws_db_instance.ledger_rds (line 24)</text>
+  <text x="24" y="668" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Evidence    : password          = &quot;SuperSecretProd123!&quot;</text>
+  <text x="24" y="688" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Standard    : OWASP IaC-02 / CWE-798</text>
+  <text x="24" y="708" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Remediation : Remove hardcoded credentials and inject via AWS Secrets Manager, Vault, or TF_VA</text>
+  <text x="24" y="728" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  R.</text>
+  <text x="24" y="748" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve"></text>
+  <text x="24" y="768" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">[HIGH] VISION-003 - Wildcard IAM Action (*) Granted</text>
+  <text x="24" y="788" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Resource    : aws_iam_policy.admin_wildcard (line 32)</text>
+  <text x="24" y="808" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Evidence    : Action   = &quot;*&quot;</text>
+  <text x="24" y="828" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Standard    : CIS AWS 1.16 / CWE-250</text>
+  <text x="24" y="848" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" xml:space="preserve">  Remediation : Replace wildcard &#x27;*&#x27; actions with explicit least-privilege IAM permissions.</text>
+</svg>
